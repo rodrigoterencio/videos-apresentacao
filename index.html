@@ -5,7 +5,7 @@
 *{box-sizing:border-box}html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:'DM Sans',Arial,sans-serif}
 #stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
 #stage>section{position:absolute;inset:0;width:1920px;height:1080px;display:none;overflow:hidden}
-#stage>section.on{display:flex}
+#stage>section:not(.on){display:none!important;visibility:hidden}
 #stage>section#pulseiras.on{display:block}
 section p,section h1,section h2,section h3{margin:0}
 #bar{position:fixed;bottom:10px;right:14px;color:#fff8;font:14px Arial;z-index:9;display:flex;gap:8px;align-items:center}
